@@ -4,9 +4,9 @@ In sports such as lacrosse shot clocks are used to maintain a special thrill to 
 
 The Shot Clock Web App developed by [DLaxV](https://dlaxv.de/) (Deutscher Lacrosse Verband/German Lacrosse Assoziation) and sponsored by [World Lacrosse](https://worldlacrosse.sport/) provides this function at minimum cost for the teams. In the following instructions you learn how to set up and use the open Shot-Clock-Web-App and what hardware you need for different scenarios of usage. Basically every device with a browser and internet connection can be used. This includes Smartphones, tablets, laptops smart-tvs and others.
 
-# How To
+# How To -
 
-## Set Up a Shot Clock
+## - Set Up a Shot Clock
 
 ### Quick create a Shot Clock
 
@@ -20,7 +20,7 @@ If you are a shot clock operator and you want to set up a shot clock for a game 
 
 ![custum_start](https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/web_app_custom_start.svg)
 
-## Join a Shot Clock
+## - Join a Shot Clock
 
 ### Join a Shot clock as display
 
@@ -34,7 +34,7 @@ If you are a shot clock operator and a shot clock is already set up for your gam
 
 ![join_controller](https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/web_app_join_controller.svg)
 
-## Control a Shot Clock
+## - Control a Shot Clock
 
 
 
