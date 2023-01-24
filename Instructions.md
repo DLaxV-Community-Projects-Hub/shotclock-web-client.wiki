@@ -44,7 +44,8 @@ Learn how to control a shot clock as an operator with the Shot Clock Web App.
 
 ![control](https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/web_app_control.svg)
 
-### Advanced Controlls
+### Advanced Controlls and how to share URLs
+
 ![control_advanced](https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/web_app_control_advanced.svg)
 
 ### Find ID and PIN and how to mute
