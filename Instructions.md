@@ -21,6 +21,8 @@ If you are a shot clock operator and you want to set up a shot clock for a game 
 
 ![custum_start](https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/web_app_custom_start.svg)
 
+## Join a Shot Clock
+
 ### Join a Shot clock as display
 
 If you are a trainer or stuff member or even a spectator and a shot clock is already set up for your game by the shot clock operator you can follow this instruction to join. 
