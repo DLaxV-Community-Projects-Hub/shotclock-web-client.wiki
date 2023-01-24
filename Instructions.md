@@ -13,7 +13,7 @@ The Shot Clock Web App developed by [DLaxV](https://dlaxv.de/) (Deutscher Lacros
 If you are a shot clock operator and you want to set up a shot clock for a game (e.g. Lacrosse Sixes) with preset settings please follow this instructions.
 (default settings: Shot Clock 30 sec | Timeout 30 sec | Quarter 120 sec | Halftime 300 sec)
 
-![quick_start](https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/web_app_quickstart.svg)
+![quick_start](https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/web_app_quick_start.svg)
 
 ### Create a Shot Clock with custom Settings
 
