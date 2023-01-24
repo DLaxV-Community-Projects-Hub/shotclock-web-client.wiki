@@ -22,6 +22,8 @@ If you are a shot clock operator and you want to set up a shot clock for a game 
 
 ## - Join a Shot Clock
 
+There are two options to join a shot clock. First if you are a operator you  normally want to access the controller page. The other option is to join as a display and use your internet connected device to show the current shot clock countdown.
+
 ### Join a Shot clock as display
 
 If you are a trainer or stuff member or even a spectator and a shot clock is already set up for your game by the shot clock operator you can follow this instruction to join. 
