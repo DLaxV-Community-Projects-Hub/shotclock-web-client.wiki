@@ -36,6 +36,11 @@ If you are a shot clock operator and a shot clock is already set up for your gam
 
 ## - Control a Shot Clock
 
+![control](https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/web_app_control.svg)
+
+![control_advanced](https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/web_app_control_advanced.svg)
+
+![ID_PIN_mute](https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/web_app_ID_PIN_mute.svg)
 
 
 
