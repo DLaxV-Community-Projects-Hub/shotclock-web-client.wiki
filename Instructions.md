@@ -62,12 +62,41 @@ As mentioned above generally every device that has access to the internet by a b
 - Tablets
 - Laptops
 - Smart-TVs (only as display)
+- Monitor-Smartphone-Combination with Adapter
 - etc.
 
-## Basic Set Up
+## Basic Setup
 
-Basically when now hardware shot clock is available it is recommended to use the Shot Clock Web App on your smartphone because it has more advanced features than a normal stopwatch. Even when nobody at the field uses the display function. But normally this won´t happen. It is common that everybody has their smartphones with them so for each team the coach or a staff member can login the shot clock web app display function to monitor the countdown. If the countdown goes underneath a typical value like 7 he/she can inform the players on the field by a call (e.g. "red"). Instead of using the smartphone at the team´s bench a tablet other devices can be positioned to be visible to the bench players, coaches and staff members. Also it is possible to use a laptop/tablet as a controller, but a smartphone is recommended because it is easier to handle.
+Basically when now hardware shot clock is available it is recommended to use the [Shot Clock Web App](https://shotclock.dlaxv.de/) on your smartphone because it has more advanced features than a normal stopwatch. Even when nobody at the field uses the display function. But normally this won´t happen. It is common that everybody has their smartphones with them so for each team the coach or a staff member can login to the shot clock web app display function to monitor the countdown. If the countdown goes underneath a typical value like 7 he/she can inform the players on the field by a call (e.g. "red"). Instead of using the smartphone at the team´s bench a tablet other devices can be positioned to be visible to the bench players, coaches and staff members. Also it is possible to use a laptop/tablet as a controller, but a smartphone is recommended because it is easier to handle. In this setup the shot clock operator needs to whistle when the shot clock expires.
 
 ![basic_setup](https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/web_app_basic_setup.svg)
 
+### Internet Connection
 
+When you want to use a tablet or a laptop as a display in the bench area, but you don´t have mobile internet connection on this devices you can set up an hotspot on the controller smartphone.
+
+### Using a smartphone or tablet
+
+Smartphones and tablets usually have activated automatic display disabling. When using them as display or controller it is recommended to disable this function.
+
+From time to time when no change in the value is performed or no button is pressed the application tend to freece. Then you have to refresh the browser side to update it.
+
+## Hardware Addons
+
+### Horn
+
+If you don´t want to whistle every time the shot clock expires you could use a Bluetooth-speaker connected to your controller device as the shot clock horn.
+
+### Power Supply
+
+If you want to use your devices for more than one game it is recommended to use Power Banks or chargers when AC supply is available. (WARNING: Be cautious when using AC supply outdoor due to electric shock hazard. Water can be very dangerous when using AC supply outdoor and a electric shock can harm people! Use a setup that provide protection against electric shock hazard)
+
+### Central display
+
+You can easily upgrade the basic setup with a central display positioned at the timer and scorer table faced to the field. For this purpose you can use a laptop, a laptop-monitor-combination, a smart-tv or a smartphone-adapter-monitor/tv-combination. (Warning: When devices like smart-TVs are used as displays it is recommended to protect them against damage by impacting lacrosse balls by adding a polycarbonate housing or something simmilar. Warning: Be cautious when using AC supply outdoor due to electric shock hazard. Water can be very dangerous when using AC supply outdoor and a electric shock can harm people! Use a setup that provide protection against electric shock hazard)
+
+#### Laptop
+
+When no Wifi is available set up a hotspot by your controller smartphone and connect the laptop to it. Use the laptop as a display faced to the field.
+
+![addon1](https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/web_app_addon_central_display1.svg)
