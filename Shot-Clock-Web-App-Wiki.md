@@ -18,7 +18,7 @@ In the development of our initiative it got more and more clear that building a 
 ![](https://github.com/Shot-Clock-DLaxV/Open-Shot-Clock/blob/main/assets/shot_clock_initiative_web_app.svg)
 
 
-# Shot Clock App
+# Shot Clock Web App
 
 The Shot-Clock-App is also open source. As mentioned above it is build of two party. This part, the shotclock-web-client is for the user interaction and running the app on your device. The [shot-clock-web-server](https://github.com/DLaxV-Community-Projects-Hub/shotclock-web-server) is build for running all the processes and the communication you need for a shot clock.
 
