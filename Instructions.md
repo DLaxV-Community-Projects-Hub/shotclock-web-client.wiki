@@ -1,6 +1,6 @@
 # The Shot Clock Web App
 
-In sports such as lacrosse shot clocks are used to maintain a special thrill to the game by increasing the need to proceed to the goal. But this only works well, when you, as a player know how much time is left. 
+In sports such as lacrosse shot clocks are used to maintain a special thrill to the game by increasing the need to proceed to the goal. But this only works well when you as a player know how much time is left. 
 
 The Shot Clock Web App developed by [DLaxV](https://dlaxv.de/) (Deutscher Lacrosse Verband/German Lacrosse Assoziation) and sponsored by [World Lacrosse](https://worldlacrosse.sport/) provides this function at minimum cost for the teams. In the following instructions you learn how to set up and use the open Shot-Clock-Web-App and what hardware you need for different scenarios of usage. Basically every device with a browser and internet connection can be used. This includes Smartphones, tablets, laptops smart-tvs and others.
 
@@ -36,9 +36,16 @@ If you are a shot clock operator and a shot clock is already set up for your gam
 
 ## - Control a Shot Clock
 
+Learn how to control a shot clock as an operator with the Shot Clock Web App.
+
+### Basic Controlls
+
 ![control](https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/web_app_control.svg)
 
+### Advanced Controlls
 ![control_advanced](https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/web_app_control_advanced.svg)
+
+### Find ID and PIN and how to mute
 
 ![ID_PIN_mute](https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/web_app_ID_PIN_mute.svg)
 
