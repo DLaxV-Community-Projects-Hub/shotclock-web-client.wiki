@@ -122,8 +122,10 @@ Connect the smartphone by an adapter to the monitor or smart-tv to mirror the di
 Examples of Adapters
 
 ![iPhone_adapter](https://m.media-amazon.com/images/I/61iyLOfKCrL._SX466_.jpg)
-[iPhone](https://www.amazon.de/gp/product/B09KMXCZB5/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)
+
+[iPhone-Adapter-Example](https://www.amazon.de/gp/product/B09KMXCZB5/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)
 
 ![android_adapter](https://m.media-amazon.com/images/I/615EgPCAD0L._AC_SX569_.jpg)
-[Android](https://www.amazon.de/gp/product/B0923RSJ8P/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)
+
+[Android-Adapter-Example](https://www.amazon.de/gp/product/B0923RSJ8P/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)
 
