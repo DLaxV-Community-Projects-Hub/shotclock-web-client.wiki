@@ -83,6 +83,8 @@ From time to time when no change in the value is performed or no button is press
 
 ## Hardware Addons
 
+Basically you can combine all of the following addons. Feel free to use it as you need it.
+
 ### Horn
 
 If you don´t want to whistle every time the shot clock expires you could use a Bluetooth-speaker connected to your controller device as the shot clock horn.
@@ -93,7 +95,7 @@ If you want to use your devices for more than one game it is recommended to use 
 
 ### Central display
 
-You can easily upgrade the basic setup with a central display positioned at the timer and scorer table faced to the field. For this purpose you can use a laptop, a laptop-monitor-combination, a smart-tv or a smartphone-adapter-monitor/tv-combination. (Warning: When devices like smart-TVs are used as displays it is recommended to protect them against damage by impacting lacrosse balls by adding a polycarbonate housing or something simmilar. Warning: Be cautious when using AC supply outdoor due to electric shock hazard. Water can be very dangerous when using AC supply outdoor and a electric shock can harm people! Use a setup that provide protection against electric shock hazard)
+You can easily upgrade the basic setup with a central display positioned at the timer and scorer table faced to the field. For this purpose you can use a laptop, a laptop-monitor-combination, a smart-tv or a smartphone-adapter-monitor/tv-combination. (Warning: When devices like smart-TVs are used as displays it is recommended to protect them against damage by impacting lacrosse balls by adding a polycarbonate housing or something simmilar. Warning: Be cautious when using AC supply outdoor due to electric shock hazard. Water can be very dangerous when using AC supply outdoor and a electric shock can harm people! Use a setup that provide protection against electric shock hazard.)
 
 #### Laptop
 
@@ -128,4 +130,11 @@ Examples of Adapters
 ![android_adapter](https://m.media-amazon.com/images/I/615EgPCAD0L._AC_SX569_.jpg)
 
 [Android-Adapter-Example](https://www.amazon.de/gp/product/B0923RSJ8P/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)
+
+
+### Displays behind each Goal
+
+You can use the setup with a smartphone + adapter + monitor/smart-tv combination twice and place them behind each goal. In this setup impact and electric shock hazard protection is very important!!!
+
+
 
