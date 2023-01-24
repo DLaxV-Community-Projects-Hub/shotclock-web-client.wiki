@@ -7,7 +7,7 @@ In the trouble of starting the first official Sixes league in Germany in 2021 wi
 
 To use the app go here:
 
-[Shot-Clock-App](https://shotclock.dlaxv.de/)
+[Shot-Clock-Web-App](https://shotclock.dlaxv.de/)
 
 
 
