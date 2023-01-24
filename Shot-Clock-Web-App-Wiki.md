@@ -1,4 +1,4 @@
-# Welcome to the shotclock-web-client wiki!
+# Welcome to the Shot Clock Web App Wiki!
 
 
 The shotclock-web-client is one part of the Shot-Clock-App, the second part is the [shot-clock-web-server](https://github.com/DLaxV-Community-Projects-Hub/shotclock-web-server). The Shot-Clock-Web-App is developed as one pillar of the [DLaxV](https://dlaxv.de/) (Deutscher Lacrosse Verband/German Lacrosse Assoziation) - Shot Clock Initiative. We at the DLaxV want to make the lacrosser's life easier. There are so many difficulties like decreasing participation inside teams due to corona crisis and others, equipment issues should not be an additional one. But there are almost none options in the market to buy professional shot clocks, even after the official start of Sixes Lacrosse worldwide. If you are lucky and find one they do not even meet all the requirements you normally have for a shot clock as a lacrosse team.
