@@ -100,3 +100,30 @@ You can easily upgrade the basic setup with a central display positioned at the 
 When no Wifi is available set up a hotspot by your controller smartphone and connect the laptop to it. Use the laptop as a display faced to the field.
 
 ![addon1](https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/web_app_addon_central_display1.svg)
+
+#### Laptop + Monitor/Smart-TV
+
+When no Wifi is available set up a hotspot by your controller smartphone and connect the laptop to it. Connect the Monitor/Smart-TV to the laptop with e.g. HDMI-cable. Use the monitor/smart-tv as a display faced to the field. Use the laptop as a display faced to the timers table.
+
+![addon2](https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/web_app_addon_central_display2.svg)
+
+#### Smart-TV (Wifi)
+
+When no Wifi is available set up a hotspot by your controller smartphone and connect the smart-tv to it. Use the smart-tv with the internal browser as a display faced to the field. 
+
+![addon3](https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/web_app_addon_central_display3.svg)
+
+#### Smartphone + Adapter + Monitor/Smart-TV
+
+Connect the smartphone by an adapter to the monitor or smart-tv to mirror the display. There are adapters for both iPhone and android available. When using an android adapter the app MiraPlug is mandatory.  Use the monitor/smart-tv as a display faced to the field. 
+
+![addon4](https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/web_app_addon_central_display4.svg)
+
+Examples of Adapters
+
+![iPhone_adapter](https://m.media-amazon.com/images/I/61iyLOfKCrL._SX466_.jpg)
+[iPhone](https://www.amazon.de/gp/product/B09KMXCZB5/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)
+
+![android_adapter](https://m.media-amazon.com/images/I/615EgPCAD0L._AC_SX569_.jpg)
+[Android](https://www.amazon.de/gp/product/B0923RSJ8P/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)
+
