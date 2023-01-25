@@ -136,7 +136,7 @@ Examples of Adapters
 
 You can use the setup with a smartphone + adapter + monitor/smart-tv combination twice and place them behind each goal. In this setup impact and electric shock hazard protection is very important!!!
 
-## Positioning of Digital Displays on the Field
+### Positioning of Digital Displays on the Field
 
 You can imagine that some sorts of digital displays are difficult to read outside in the sun. When setting up your devices for a game you should also consider this  beside the distribution of the devices for all they should see them.
 
