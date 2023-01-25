@@ -15,8 +15,8 @@ In the development of our initiative it got more and more clear that building a 
 
 # Shot Clock Web App
 
-The Shot-Clock-App is also open source. As mentioned above it is build of two party. This part, the shotclock-web-client is for the user interaction and running the app on your device. The [shot-clock-web-server](https://github.com/DLaxV-Community-Projects-Hub/shotclock-web-server) is build for running all the processes and the communication you need for a shot clock.
+The [Shot Clock Web App](https://shotclock.dlaxv.de/) is also open source. As mentioned above it is build of two parts. This part, the shotclock-web-client is for the user interaction and running the app on your device. The [shot-clock-web-server](https://github.com/DLaxV-Community-Projects-Hub/shotclock-web-server) is build for running all the processes and the communication you need for a shot clock.
 
-The development of the Shot-Clock-Web-App is sponsored by [World Lacrosse](https://worldlacrosse.sport/)
+The development of the [Shot Clock Web App](https://shotclock.dlaxv.de/) is sponsored by [World Lacrosse](https://worldlacrosse.sport/)
 
 Sticks up!
