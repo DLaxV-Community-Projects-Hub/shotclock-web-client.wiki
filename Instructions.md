@@ -4,9 +4,9 @@ In sports such as lacrosse shot clocks are used to maintain a special thrill to 
 
 The Shot Clock Web App developed by [DLaxV](https://dlaxv.de/) (Deutscher Lacrosse Verband/German Lacrosse Assoziation) and sponsored by [World Lacrosse](https://worldlacrosse.sport/) provides this functionality at minimum cost for the teams. In the following instructions you learn how to set up and use the open [Shot Clock Web App](https://shotclock.dlaxv.de/) and what hardware you need for different scenarios of usage. Basically every device with a browser and internet connection can be used. This includes smartphones, tablets, laptops, smart-TVs and others.
 
-# How to -
+# How to..
 
-## - Set Up a Shot Clock
+## ..Set Up a Shot Clock
 
 ### Quick Create a Shot Clock
 
@@ -20,7 +20,7 @@ If you are a shot clock operator and you want to set up a shot clock for a game 
 
 ![custum_start](https://github.com/DLaxV-Community-Projects-Hub/shotclock-web-client/blob/main/assets/web_app_custom_start.svg)
 
-## - Join a Shot Clock
+## ..Join a Shot Clock
 
 There are two options to join a shot clock. First if you are a operator you normally want to access the controller page. The other option is to join as a display and use your internet connected device to show the current shot clock countdown.
 
@@ -36,7 +36,7 @@ If you are a shot clock operator and a shot clock is already set up for your gam
 
 ![join_controller](https://github.com/DLaxV-Community-Projects-Hub/shotclock-web-client/blob/main/assets/web_app_join_controller.svg)
 
-## - Control a Shot Clock
+## ..Control a Shot Clock
 
 Learn how to control a shot clock as an operator with the Shot Clock Web App.
 
