@@ -54,7 +54,7 @@ Learn how to control a shot clock as an operator with the Shot Clock Web App.
 
 # Hardware
 
-As mentioned above generally every device that has access to the internet by a browser can be used either to control the shot clock or show it as a display. The amount of displays per shot clock is theoretically not limited. This flexibility of the system makes different use cases possible. Following you can find some examples of how to use the [Shot Clock Web App](https://github.com/DLaxV-Community-Projects-Hub/shotclock-web-client/blob/main/assets/ on the field.
+As mentioned above generally every device that has access to the internet by a browser can be used either to control the shot clock or show it as a display. The amount of displays per shot clock is theoretically not limited. This flexibility of the system makes different use cases possible. Following you can find some examples of how to use the [Shot Clock Web App](https://shotclock.dlaxv.de/) on the field.
 
 ## List of Potentially Usable Devices (Internet Connection Assumed)
 
@@ -67,7 +67,7 @@ As mentioned above generally every device that has access to the internet by a b
 
 ## Basic Setup
 
-Basically when no hardware shot clock is available it is recommended to use the [Shot Clock Web App](https://github.com/DLaxV-Community-Projects-Hub/shotclock-web-client/blob/main/assets/ on your smartphone because it has more advanced features than a normal stopwatch. Even when nobody at the field uses the display function. But normally this won´t happen. It is common that everybody has their smartphones with them so for each team the coach or a staff member can login to the shot clock web app display function to monitor the countdown. If the countdown goes underneath a typical value like 7 he/she can inform the players on the field by a call (e.g. "red"). Instead of using the smartphone at the team´s bench a tablet other devices can be positioned to be visible to the bench players, coaches and staff members. Also it is possible to use a laptop/tablet as a controller, but a smartphone is recommended because it is easier to handle. In this setup the shot clock operator needs to whistle when the shot clock expires.
+Basically when no hardware shot clock is available it is recommended to use the [Shot Clock Web App](https://shotclock.dlaxv.de/) on your smartphone because it has more advanced features than a normal stopwatch. Even when nobody at the field uses the display function. But normally this won´t happen. It is common that everybody has their smartphones with them so for each team the coach or a staff member can login to the shot clock web app display function to monitor the countdown. If the countdown goes underneath a typical value like 7 he/she can inform the players on the field by a call (e.g. "red"). Instead of using the smartphone at the team´s bench a tablet other devices can be positioned to be visible to the bench players, coaches and staff members. Also it is possible to use a laptop/tablet as a controller, but a smartphone is recommended because it is easier to handle. In this setup the shot clock operator needs to whistle when the shot clock expires.
 
 ![basic_setup](https://github.com/DLaxV-Community-Projects-Hub/shotclock-web-client/blob/main/assets/web_app_basic_setup.svg)
 
