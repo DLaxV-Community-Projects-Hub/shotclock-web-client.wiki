@@ -127,6 +127,7 @@ Examples of Adapters
 
 [iPhone-Adapter-Example](https://www.amazon.de/gp/product/B09KMXCZB5/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)
 
+<img src="https://m.media-amazon.com/images/I/615EgPCAD0L._AC_SX569_.jpg" width=50% height=50%>
 ![android_adapter](https://m.media-amazon.com/images/I/615EgPCAD0L._AC_SX569_.jpg)
 
 [Android-Adapter-Example](https://www.amazon.de/gp/product/B0923RSJ8P/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)
