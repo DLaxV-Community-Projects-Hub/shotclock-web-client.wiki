@@ -1,4 +1,4 @@
-https://github.com/DLaxV-Community-Projects-Hub/shotclock-web-client/blob/main/assets/
+# [Shot Clock Web App Wiki](https://github.com/DLaxV-Community-Projects-Hub/shotclock-web-client/wiki/Shot-Clock-Web-App-Wiki)
 
 In sports such as lacrosse shot clocks are used to maintain a special thrill to the game by increasing the need to proceed to the goal. But this only works well when the players on the field know how much time is left to finish. 
 
@@ -123,12 +123,11 @@ Connect the smartphone by an adapter to the monitor or smart-TV to mirror the di
 
 Examples of Adapters
 
-![iPhone_adapter](https://m.media-amazon.com/images/I/61iyLOfKCrL._SX466_.jpg)
+<img src="https://m.media-amazon.com/images/I/61iyLOfKCrL._SX466_.jpg" width=40% height=40%>
 
 [iPhone-Adapter-Example](https://www.amazon.de/gp/product/B09KMXCZB5/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)
 
-<img src="https://m.media-amazon.com/images/I/615EgPCAD0L._AC_SX569_.jpg" width=50% height=50%>
-![android_adapter](https://m.media-amazon.com/images/I/615EgPCAD0L._AC_SX569_.jpg)
+<img src="https://m.media-amazon.com/images/I/615EgPCAD0L._AC_SX569_.jpg" width=40% height=40%>
 
 [Android-Adapter-Example](https://www.amazon.de/gp/product/B0923RSJ8P/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)
 
