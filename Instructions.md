@@ -1,4 +1,4 @@
-# [Shot Clock Web App Wiki](https://github.com/DLaxV-Community-Projects-Hub/shotclock-web-client/wiki/Shot-Clock-Web-App-Wiki)
+# [Shot Clock Web App](https://shotclock.dlaxv.de/)
 
 In sports such as lacrosse shot clocks are used to maintain a special thrill to the game by increasing the need to proceed to the goal. But this only works well when the players on the field know how much time is left to finish. 
 
