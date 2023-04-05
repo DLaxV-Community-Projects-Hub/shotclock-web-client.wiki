@@ -12,13 +12,13 @@ The Shot Clock Web App developed by [DLaxV](https://dlaxv.de/) (Deutscher Lacros
 
 If you are a shot clock operator and you want to set up a shot clock for a game (e.g. Lacrosse Sixes) with preset settings please follow this instructions. (default settings: Shot Clock 30 sec | Timeout 30 sec | Quarter 120 sec | Halftime 300 sec)
 
-![quick_start](https://github.com/DLaxV-Community-Projects-Hub/shotclock-web-client/blob/main/assets/web_app_quick_start.svg)
+[[/assets/web_app_quick_start.svg]]
 
 ### Create a Shot Clock with Custom Settings
 
 If you are a shot clock operator and you want to set up a shot clock for a game with other than preset settings please follow this instructions. (default settings: Shot Clock 30 sec | Timeout 30 sec | Quarter 120 sec | Halftime 300 sec)
 
-![custum_start](https://github.com/DLaxV-Community-Projects-Hub/shotclock-web-client/blob/main/assets/web_app_custom_start.svg)
+[[/assets/web_app_custom_start.svg]]
 
 ## ..Join a Shot Clock
 
@@ -28,13 +28,13 @@ There are two options to join a shot clock. First if you are a operator you norm
 
 If you are a trainer or stuff member or even a spectator and a shot clock is already set up for your game by the shot clock operator you can follow this instruction to join. 
 
-![join_display](https://github.com/DLaxV-Community-Projects-Hub/shotclock-web-client/blob/main/assets/web_app_join_display.svg)
+[[/assets/web_app_join_display.svg]]
 
 ### Join a Shot clock as Controller
 
 If you are a shot clock operator and a shot clock is already set up for your game by somebody else or you want to change the device on which you control the clock you can follow this instruction to join as a controller. 
 
-![join_controller](https://github.com/DLaxV-Community-Projects-Hub/shotclock-web-client/blob/main/assets/web_app_join_controller.svg)
+[[/assets/web_app_join_controller.svg]]
 
 ## ..Control a Shot Clock
 
@@ -42,15 +42,15 @@ Learn how to control a shot clock as an operator with the Shot Clock Web App.
 
 ### Basic Controls
 
-![control](https://github.com/DLaxV-Community-Projects-Hub/shotclock-web-client/blob/main/assets/web_app_control.svg)
+[[/assets/web_app_control.svg]]
 
 ### Advanced Controls and How to Share URLs
 
-![control_advanced](https://github.com/DLaxV-Community-Projects-Hub/shotclock-web-client/blob/main/assets/web_app_control_advanced.svg)
+[[/assets/web_app_control_advanced.svg]]
 
 ### Find ID and PIN and How to Mute
 
-![ID_PIN_mute](https://github.com/DLaxV-Community-Projects-Hub/shotclock-web-client/blob/main/assets/web_app_ID_PIN_mute.svg)
+[[/assets/web_app_ID_PIN_mute.svg]]
 
 # Hardware
 
@@ -69,7 +69,7 @@ As mentioned above generally every device that has access to the internet by a b
 
 Basically when no hardware shot clock is available it is recommended to use the [Shot Clock Web App](https://shotclock.dlaxv.de/) on your smartphone because it has more advanced features than a normal stopwatch. Even when nobody at the field uses the display function. But normally this won´t happen. It is common that everybody has their smartphones with them so for each team the coach or a staff member can login to the shot clock web app display function to monitor the countdown. If the countdown goes underneath a typical value like 7 he/she can inform the players on the field by a call (e.g. "red"). Instead of using the smartphone at the team´s bench a tablet other devices can be positioned to be visible to the bench players, coaches and staff members. Also it is possible to use a laptop/tablet as a controller, but a smartphone is recommended because it is easier to handle. In this setup the shot clock operator needs to whistle when the shot clock expires.
 
-![basic_setup](https://github.com/DLaxV-Community-Projects-Hub/shotclock-web-client/blob/main/assets/web_app_basic_setup.svg)
+[[/assets/web_app_basic_setup.svg]]
 
 ### Internet Connection
 
@@ -101,25 +101,25 @@ You can easily upgrade the basic setup with a central display positioned at the 
 
 When no Wifi is available set up a hotspot by your controller smartphone and connect the laptop to it. Use the laptop as a display faced to the field.
 
-![addon1](https://github.com/DLaxV-Community-Projects-Hub/shotclock-web-client/blob/main/assets/web_app_addon_central_display1.svg)
+[[/assets/web_app_addon_central_display1.svg]]
 
 #### Laptop + Monitor/Smart-TV
 
 When no Wifi is available set up a hotspot by your controller smartphone and connect the laptop to it. Connect the monitor/smart-TV to the laptop with e.g. HDMI-cable. Use the monitor/smart-TV as a display faced to the field. Use the laptop as a display faced to the timers table.
 
-![addon2](https://github.com/DLaxV-Community-Projects-Hub/shotclock-web-client/blob/main/assets/web_app_addon_central_display2.svg)
+[[/assets/web_app_addon_central_display2.svg]]
 
 #### Smart-TV (Wifi)
 
 When no Wifi is available set up a hotspot by your controller smartphone and connect the smart-TV to it. Use the smart-TV with the internal browser as a display faced to the field. 
 
-![addon3](https://github.com/DLaxV-Community-Projects-Hub/shotclock-web-client/blob/main/assets/web_app_addon_central_display3.svg)
+[[/assets/web_app_addon_central_display3.svg]]
 
 #### Smartphone + Adapter + Monitor/Smart-TV
 
 Connect the smartphone by an adapter to the monitor or smart-TV to mirror the display. There are adapters for both iPhone and Android available. When using an android adapter the app [MiraPlug](https://mirascreen.com/pages/download-miraplug) (you can find it also in the Play Store) is mandatory.  Use the monitor/smart-TV as a display faced to the field. 
 
-![addon4](https://github.com/DLaxV-Community-Projects-Hub/shotclock-web-client/blob/main/assets/web_app_addon_central_display4.svg)
+[[/assets/web_app_addon_central_display4.svg]]
 
 Examples of Adapters
 
