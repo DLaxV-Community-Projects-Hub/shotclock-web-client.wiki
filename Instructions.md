@@ -10,31 +10,93 @@ The Shot Clock Web App developed by [DLaxV](https://dlaxv.de/) (Deutscher Lacros
 
 ### Quick Create a Shot Clock
 
-If you are a shot clock operator and you want to set up a shot clock for a game (e.g. Lacrosse Sixes) with preset settings please follow this instructions. (default settings: Shot Clock 30 sec | Timeout 30 sec | Quarter 120 sec | Halftime 300 sec)
+If you are a shot clock operator and you want to set up a shot clock for a game quickly, choose one of the presets. The shot clock is created right away with a random ID and PIN and you land on the controller page.
 
-[[/assets/web_app_quick_start.svg]]
+<table>
+<tr>
+<td width="340"><img src="assets/web_app_quick_start.png" width="320" alt="Presets on the start page"></td>
+<td valign="top">
+
+1. Press the preset that fits your game:
+
+| Preset | Shot clock | Timeout | Quarter break | Halftime break |
+|---|---|---|---|---|
+| Default | 30 sec | 30 sec | 120 sec | 300 sec |
+| WorldLacrosse Field | 80 sec | 90 sec | 120 sec | 600 sec |
+| WorldLacrosse Box | 30 sec | 45 sec | 120 sec | 720 sec |
+| WorldLacrosse Sixes | 30 sec | 60 sec | 120 sec | 300 sec |
+
+The WorldLacrosse presets follow the World Lacrosse rule books 2026-2028.
+
+</td>
+</tr>
+</table>
 
 ### Create a Shot Clock with Custom Settings
 
-If you are a shot clock operator and you want to set up a shot clock for a game with other than preset settings please follow this instructions. (default settings: Shot Clock 30 sec | Timeout 30 sec | Quarter 120 sec | Halftime 300 sec)
+If you are a shot clock operator and you want to set up a shot clock for a game with other than the preset settings please follow these instructions. (default settings: Shot Clock 30 sec | Timeout 30 sec | Quarter break 120 sec | Halftime break 300 sec)
 
-[[/assets/web_app_custom_start.svg]]
+<table>
+<tr>
+<td width="340"><img src="assets/web_app_custom_start.png" width="320" alt="Custom settings on the start page"></td>
+<td valign="top">
+
+1. Press "Custom settings"
+2. Insert the following custom settings:
+   1. **Shot Clock ID** (the ID you need to start a display; a random one is suggested)
+   2. **Controller PIN** (the PIN secures the controller panel; a random one is suggested)
+   3. **Shot Clock [s]** (start value in seconds)
+   4. **Timeout [s]** (timeout time in seconds)
+   5. **Quarter break [s]** (break between the quarters in seconds)
+   6. **Halftime break [s]** (halftime break in seconds)
+3. Press "Create"
+
+</td>
+</tr>
+</table>
 
 ## ..Join a Shot Clock
 
-There are two options to join a shot clock. First if you are a operator you normally want to access the controller page. The other option is to join as a display and use your internet connected device to show the current shot clock countdown.
+There are two options to join a shot clock. First if you are an operator you normally want to access the controller page. The other option is to join as a display and use your internet connected device to show the current shot clock countdown.
 
 ### Join a Shot Clock as Display
 
-If you are a trainer or stuff member or even a spectator and a shot clock is already set up for your game by the shot clock operator you can follow this instruction to join. 
+If you are a trainer or staff member or even a spectator and a shot clock is already set up for your game by the shot clock operator you can follow these instructions to join.
 
-[[/assets/web_app_join_display.svg]]
+<table>
+<tr>
+<td width="340"><img src="assets/web_app_join_display.png" width="320" alt="Join as display"></td>
+<td valign="top">
 
-### Join a Shot clock as Controller
+1. Fill in the Shot Clock ID of the shot clock you want to join as a display\*
+2. Press "View shot clock"
 
-If you are a shot clock operator and a shot clock is already set up for your game by somebody else or you want to change the device on which you control the clock you can follow this instruction to join as a controller. 
+\*The ID can be provided by the shot clock operator. The operator can also share a link to join by messenger, email etc.
 
-[[/assets/web_app_join_controller.svg]]
+</td>
+</tr>
+</table>
+
+### Join a Shot Clock as Controller
+
+If you are a shot clock operator and a shot clock is already set up for your game by somebody else or you want to change the device on which you control the clock you can follow these instructions to join as a controller.
+
+<table>
+<tr>
+<td width="340"><img src="assets/web_app_join_controller.png" width="320" alt="Join as controller"></td>
+<td valign="top">
+
+1. Fill in the Shot Clock ID\* of the shot clock you want to join as a controller
+2. Press "Open controller"
+3. Insert the PIN\*\* for the controller in the pop-up field
+
+\*The ID can be provided by the shot clock operator. The operator can also share a link to join by messenger, email etc.
+
+\*\*The PIN can also be provided by the shot clock operator. It is shown on the controller page (top right) and is set initially when a shot clock is created.
+
+</td>
+</tr>
+</table>
 
 ## ..Control a Shot Clock
 
@@ -42,15 +104,62 @@ Learn how to control a shot clock as an operator with the Shot Clock Web App.
 
 ### Basic Controls
 
-[[/assets/web_app_control.svg]]
+<table>
+<tr>
+<td width="620"><img src="assets/web_app_control.png" width="600" alt="Start, stop and reset"></td>
+<td valign="top">
+
+1. Start the shot clock countdown by pressing the "START" button
+2. Toggle between running clock and pausing by pressing the "STOP" resp. "START" button
+3. Reset the shot clock by pressing the "RESET" button
+   1. when the shot clock is running while resetting it, the clock stays in running mode
+   2. when the shot clock is stopped while resetting it, the shot clock resets to its initial value and is still paused
+4. Press "Show advanced controls" to open an additional control button panel to control the horn manually, manipulate the clock and other advanced controls
+
+On a computer you can also use the keyboard: **Space** or **Enter** starts/stops the clock, **M**, **C** or **Backspace** resets it.
+
+</td>
+</tr>
+</table>
 
 ### Advanced Controls and How to Share URLs
 
-[[/assets/web_app_control_advanced.svg]]
+<table>
+<tr>
+<td width="340"><img src="assets/web_app_control_advanced.png" width="320" alt="Advanced controls"></td>
+<td valign="top">
+
+1. Open the advanced control panel by pressing "Show advanced controls"
+2. Manipulate the time
+   1. current time -5 sec
+   2. current time -1 sec
+   3. rewind button: go back to the value before the last reset
+   4. current time +1 sec
+   5. current time +5 sec
+3. Sound the horn manually
+4. Start the countdown for the timeout
+5. Start the countdown for the quarter break
+6. Start the countdown for the halftime break
+7. Share the URL for joining as a display by messenger, email etc.
+8. Share the URL for joining as a controller by messenger, email etc.
+
+</td>
+</tr>
+</table>
 
 ### Find ID and PIN and How to Mute
 
-[[/assets/web_app_ID_PIN_mute.svg]]
+<table>
+<tr>
+<td width="340"><img src="assets/web_app_ID_PIN_mute.png" width="320" alt="ID, PIN and mute button"></td>
+<td valign="top">
+
+1. Find the Shot Clock ID and PIN here to share them with teams, coaches, staff members or spectators
+2. Use this button to mute the shot clock on this device
+
+</td>
+</tr>
+</table>
 
 # Hardware
 
